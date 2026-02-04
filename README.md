@@ -31,7 +31,7 @@ Aplicación de escritorio desarrollada en **Java** que permite convertir monedas
 
 
 
-##🔐 Configuración de la API Key (IMPORTANTE)
+## 🔐 Configuración de la API Key (IMPORTANTE)
 
 Este proyecto utiliza una API de tasas de cambio que requiere una API Key personal.
 Por motivos de seguridad, la clave NO está incluida en el código fuente.
