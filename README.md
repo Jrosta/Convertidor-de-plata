@@ -2,7 +2,7 @@
 
 Aplicación de escritorio desarrollada en **Java** que permite convertir monedas en tiempo real utilizando una **API externa**, arquitectura por capas y buenas prácticas de desarrollo.
 
----
+
 
 ## 🚀 Funcionalidades
 
@@ -16,7 +16,7 @@ Aplicación de escritorio desarrollada en **Java** que permite convertir monedas
 ✔ Botón para limpiar historial  
 ✔ Uso de variables de entorno para seguridad
 
----
+
 
 ## 🧠 Tecnologías utilizadas
 
@@ -29,13 +29,13 @@ Aplicación de escritorio desarrollada en **Java** que permite convertir monedas
 - Manejo de archivos
 - Variables de entorno
 
----
+
 
 ## 🔐 Seguridad
 
 La API Key **no está en el código**. Esto evita exponer credenciales en GitHub. Se gestiona mediante variable de entorno: EXCHANGE_API_KEY
 
----
+
 
 
 ## ▶️ Cómo ejecutar
@@ -44,7 +44,7 @@ La API Key **no está en el código**. Esto evita exponer credenciales en GitHub
 2. Configurar variable de entorno con tu API Key
 3. Ejecutar `Main.java`
 
----
+
 
 ## 🎯 Objetivo del proyecto
 
@@ -56,7 +56,6 @@ Este proyecto fue desarrollado como práctica de:
 - Manejo de datos y persistencia
 - Buenas prácticas de seguridad
 
----
 
 ## 👨‍💻 Autor
 
