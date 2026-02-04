@@ -31,11 +31,12 @@ Aplicación de escritorio desarrollada en **Java** que permite convertir monedas
 
 
 
-## 🔐 Seguridad
+##🔐 Configuración de la API Key (IMPORTANTE)
 
-La API Key **no está en el código**. Esto evita exponer credenciales en GitHub. Se gestiona mediante variable de entorno: EXCHANGE_API_KEY
+Este proyecto utiliza una API de tasas de cambio que requiere una API Key personal.
+Por motivos de seguridad, la clave NO está incluida en el código fuente.
 
-
+La aplicación obtiene la clave desde una variable de entorno, que es la forma correcta de trabajar en proyectos reales y entornos profesionales.
 
 
 ## ▶️ Cómo ejecutar
